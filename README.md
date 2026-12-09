@@ -60,3 +60,14 @@ Bluetooth 機器（車・スピーカー・イヤホンなど）につないだ�
 - **再生が始まらない**：「セットアップ」に未設定の項目がないか確かめてください。特に電池の使用が「制限なし」になっていないと、画面が消えている間に止められることがあります
 - **「通知へのアクセス」が選べない**：アプリ情報の右上の「︙」→「制限付き設定を許可」を選んでから、もう一度お試しください
 - **再生できなかった理由を知りたい**：ホームの「最近の再生」に理由が表示されます
+
+## 使用しているオープンソースソフトウェア
+このアプリは、次のオープンソースソフトウェアを使用しています。一覧とライセンスの全文は、アプリの「設定 → このアプリ → オープンソースライセンス」でも確認できます。
+
+| 名称 | 著作権者 | ライセンス | 用途 |
+|---|---|---|---|
+| [Kotlin Standard Library](https://github.com/JetBrains/kotlin) | JetBrains s.r.o. and Kotlin Programming Language contributors | Apache License 2.0 | アプリ全体（Kotlin の標準ライブラリ） |
+| [JetBrains Java Annotations](https://github.com/JetBrains/java-annotations) | JetBrains s.r.o. | Apache License 2.0 | Kotlin の標準ライブラリが使用 |
+| [Material Icons](https://github.com/google/material-design-icons) | Google LLC | Apache License 2.0 | 画面下部のメニュー、クイック設定のタイル、ショートカットのアイコン |
+
+Apache License 2.0 の全文：https://www.apache.org/licenses/LICENSE-2.0
