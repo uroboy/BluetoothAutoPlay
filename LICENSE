@@ -9,5 +9,6 @@ Redistribution of this application, in whole or in part, is prohibited without p
 Please obtain this application only from the official releases page:
 https://github.com/uroboy/BluetoothAutoPlay/releases
 
-This application includes open source software licensed under the Apache License 2.0.
+This application includes open source software (Apache License 2.0, MIT License, BSD 3-Clause License)
+and Google Play services / Firebase SDKs (Android Software Development Kit License), each under its own license.
 See the open source software section of README.md, or the license screen in the application.
